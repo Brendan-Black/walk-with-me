@@ -1,0 +1,14 @@
+{
+  "name": "walk-with-me",
+  "displayName": "Walk With Me",
+  "version": "1.0.0",
+  "description": "Walks you through every open question in your current work with structured prompts, then records what you decided in your plan and spec files.",
+  "author": {
+    "name": "Brendan Black",
+    "url": "https://github.com/Brendan-Black"
+  },
+  "homepage": "https://github.com/Brendan-Black/walk-with-me",
+  "repository": "https://github.com/Brendan-Black/walk-with-me",
+  "license": "Unlicense",
+  "keywords": ["questions", "decisions", "planning", "workflow"]
+}
