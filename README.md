@@ -1,6 +1,6 @@
 # walk-with-me
 
-A [Claude Code](https://code.claude.com) skill that walks you through every open question in your current work, then
+A Claude Code skill that walks you through every open question in your current work, then
 records what you decided.
 
 Long sessions pile up loose ends: questions you never answered, TBDs in the plan, assumptions Claude made along the
@@ -8,14 +8,7 @@ way. Type `/walk-with-me` and Claude collects them and asks you with structured 
 
 ## Install
 
-For all your projects:
-
-```sh
-git clone https://github.com/Brendan-Black/walk-with-me.git ~/.claude/skills/walk-with-me
-```
-
-For one project, clone or copy it into that project's `.claude/skills/walk-with-me` instead. To update, run `git pull`
-in that folder.
+Install it as a plugin in Claude Code. Or copy `SKILL.md` into a skill folder of your own, named `walk-with-me`.
 
 ## Use
 
