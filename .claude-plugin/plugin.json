@@ -1,7 +1,7 @@
 {
   "name": "walk-with-me",
   "displayName": "Walk With Me",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Walks you through every open question in your current work with structured prompts, then records what you decided in your plan and spec files.",
   "author": {
     "name": "Brendan Black",

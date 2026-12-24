@@ -24,9 +24,11 @@ Or ask in your own words: "walk me through the open decisions".
 ## What it does
 
 1. **Gathers** open questions from the conversation, the spec and plan files in play, and subagent reports. It looks up
-   what the code can answer, and picks a default where a wrong guess would be cheap.
+   what the code can answer, and picks a default where a wrong guess would be cheap. It lists those defaults before the
+   first question, so you can object.
 2. **Asks** the rest, blocking questions first. Weighty questions get their own prompt; small ones are grouped. You can
-   always type your own answer, and a question you skip stays open.
+   always type your own answer, and a question you skip stays open. Pushing, merging, deploying, publishing or deleting
+   always needs your explicit yes.
 3. **Records** the decisions in the spec, plan or notes file they belong to, sums up, and carries on with the task.
 
 It edits your spec and plan files without asking separately. It never creates one just to hold the answers.

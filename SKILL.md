@@ -1,6 +1,6 @@
 ---
 name: walk-with-me
-description: Walk the user through the open questions in the current work using structured AskUserQuestion prompts, then record the decisions. Use when the user invokes /walk-with-me (optionally with a topic) or asks to be walked through outstanding decisions.
+description: Walk the user through the open questions in the current work using structured AskUserQuestion prompts, then record the decisions. Use when the user invokes /walk-with-me (optionally with a topic), asks to be walked through outstanding decisions, or says things like "ask me what you need", "what do you need from me?" or "what's still undecided?".
 ---
 
 # Walk With Me
@@ -22,7 +22,10 @@ Then sort each item:
 - **Already answered**, in the conversation or on disk: drop it.
 - **Answerable from the code or docs:** look it up.
 - **A wrong guess would be costly or hard to reverse, or it is a matter of the user's taste or intent:** ask. This includes assumptions already made.
+- **Whether to push, merge, deploy, publish, delete, or do anything else that is hard to undo or that others will see:** ask, unless the user has already approved that specific action. Never make it a default.
 - **Anything else:** pick a sensible default.
+
+Before the first question, list the defaults you chose, one line each, so the user can object. If they object to one, use their answer or ask about it. Don't wait for approval of the list.
 
 If nothing is left to ask, say so, list any defaults you chose, and go to Step 3.
 
@@ -45,4 +48,4 @@ If an answer is unclear or raises a new question, follow up the same way. If the
 
 1. **Save the decisions** in the spec, plan or notes file they belong to, following its conventions and replacing the TBD they settle. If no such file exists, don't create one; the summary is the record.
 2. **Summarize briefly:** each decision and where it was saved, the defaults you chose, and what is still open.
-3. **Carry on with the task** using those decisions, unless the user asked to stop. Don't start work that depends on a question still open.
+3. **Carry on with the task** using those decisions, unless the user asked to stop. Don't start work that depends on a question still open. A skipped question is not a yes, and settling how to do something is not approval to push, merge, deploy, publish or delete.
